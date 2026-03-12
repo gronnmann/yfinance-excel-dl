@@ -38,16 +38,16 @@ yfinance-excel-dl AAPL,MSFT,GOOG
 
 ```bash
 # Last 3 years of monthly close prices for two stocks
-python main.py AAPL MSFT --interval 1wk --period 3y
+yfinance-excel-dl AAPL MSFT --interval 1wk --period 3y
 
 # Last 20 monthly observations
-python main.py AAPL MSFT --interval 1mo --last 20
+yfinance-excel-dl AAPL MSFT --interval 1mo --last 20
 
 # Adjusted close, daily, saved to a custom file
-python main.py TSLA --col adj_close --interval 1d --period 1y --out tsla.xlsx
+yfinance-excel-dl TSLA --col adj_close --interval 1d --period 1y --out tsla.xlsx
 
 # Volume for multiple tickers, last 52 weeks
-python main.py AAPL GOOG AMZN --col volume --interval 1wk --last 52
+yfinance-excel-dl AAPL GOOG AMZN --col volume --interval 1wk --last 52
 ```
 
 ## Output
